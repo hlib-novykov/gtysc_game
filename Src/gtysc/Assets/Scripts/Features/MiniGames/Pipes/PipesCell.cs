@@ -76,7 +76,7 @@ public class PipesCell : MonoBehaviour
 
     public void UpdateInput()
     {
-        if (PipeType == 0) return;
+        if (PipeType < 3) return;
 
         rotation = (rotation + 1) % (maxRotation + 1);
         currentPipe.transform.eulerAngles = new Vector3(0, 0, rotation * rotationMultiplier);

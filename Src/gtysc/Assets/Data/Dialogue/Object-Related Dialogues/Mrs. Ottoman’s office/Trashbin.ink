@@ -1,1 +1,1 @@
-“They don’t seem to be using them a lot”#speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
+Квитанції Мишачого банку. Датовані 1986 роком. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

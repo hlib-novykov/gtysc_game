@@ -1,1 +1,1 @@
-“Your office is behind the right door. Have a nice first day!”  #speaker:Christina #portrait:Administration #layout:right #audio:AdministrationVoice
+Тьотю... а ви правда соцпрацівниця? Бо у вас блискітки з-під куртки сиплються. Дивіться, у мене зуб хитається. Перший! Якщо зубна фея існує, хай забере. Я їй малюнок під подушку покладу. #speaker:Софійка #portrait:Administration #layout:right #audio:AdministrationVoice

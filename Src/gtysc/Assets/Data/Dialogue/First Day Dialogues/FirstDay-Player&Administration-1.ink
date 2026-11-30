@@ -1,7 +1,6 @@
-Oh hi! You must Mr. Melnyk? #speaker:Christina #portrait:Administration #layout:right #audio:AdministrationVoice
-Uh... Yes, Orest Melnyk Romanovych... your company sent me an offer letter... right? “The badge on her chest. «Mrs. Vanderboom»” #speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
-Yes, wonderful! Mrs. Ottoman is waiting for you in her office on the left. #speaker:Christina #portrait:Administration #layout:right #audio:AdministrationVoice
-“It’s all just a corporate policy, to be nice and polite, nobody is trying to deceive and distract you”. Uh... Thank you... I’ll be on my way then. #speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
-
-
-
+Ой, а ви, мабуть, із соцслужби? Заходьте, заходьте! Борщику? #speaker:Мама Ліда #portrait:Administration #layout:right #audio:AdministrationVoice
+Так... Зінаїда, соціальна служба. Плановий огляд... житлових умов. І зубів. Тобто жильців. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice
+Зубів у нас — ого! Сто штук на кожного, рахували всією родиною. Передається по жіночій лінії. #speaker:Мама Ліда #portrait:Administration #layout:right #audio:AdministrationVoice
+«Усміхається всіма сотнею одразу. Це вже не гостинність, це погроза.» #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice
+Тільки спершу до бабці. У нас бабця вирішує, хто в цьому домі ночує. Її кімната ліворуч. #speaker:Мама Ліда #portrait:Administration #layout:right #audio:AdministrationVoice
+Дякую... Ідо. Тобто Лідо. Піду. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

@@ -1,1 +1,1 @@
-“They seem to really like this type of plant”#speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
+Алое в горщику. Колюче, як мама Ліда о шостій ранку. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

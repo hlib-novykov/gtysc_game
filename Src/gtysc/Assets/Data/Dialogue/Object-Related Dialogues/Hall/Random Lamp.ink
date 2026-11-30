@@ -1,3 +1,1 @@
-“A tall lamp with a durable steel neck. Must be a good source of light at night”#speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
-
-
+Абажур з бахромою. Бахрома з зубів? Ні, просто бахрома. Видихаємо. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

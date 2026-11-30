@@ -1,1 +1,1 @@
-“The positioning of the lamps is rather unusual.”#speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
+Лампа горить сорок років. Як і бабця. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

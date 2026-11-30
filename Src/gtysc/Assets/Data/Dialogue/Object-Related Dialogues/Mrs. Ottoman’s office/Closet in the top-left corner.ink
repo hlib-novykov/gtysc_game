@@ -1,1 +1,1 @@
-“Unusually shiny. A very durable closet”#speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
+Шафа. Пахне нафталіном і пилком. Чарівним. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

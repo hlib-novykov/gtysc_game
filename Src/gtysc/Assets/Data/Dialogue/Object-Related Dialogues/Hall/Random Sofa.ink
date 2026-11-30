@@ -1,1 +1,1 @@
-“Soft and cozy sofa, seems to be lightweight. It seems to be new and fairly unused” #speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
+Розкладачка. Мій номер люкс на сьогодні. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

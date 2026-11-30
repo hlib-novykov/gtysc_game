@@ -1,1 +1,1 @@
-“A more comfortable, leather sofa. Seems to be heavier than the ones in the hall.”#speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
+Крісло-гойдалка гойдається саме. Без бабці. Чудово. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

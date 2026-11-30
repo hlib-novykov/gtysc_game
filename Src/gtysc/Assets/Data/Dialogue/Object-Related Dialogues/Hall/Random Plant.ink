@@ -1,2 +1,1 @@
-“A medium-sized office plant. You wouldn’t be able to take cover or hide behind it”
-#speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
+Фікус. Єдиний у домі без зубів. Мабуть. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

@@ -1,1 +1,1 @@
-“A shelf. Seem to be made out of whole wood. It wouldn’t be reasonable to take a peek, while she is in the room”#speaker:Orest #portrait:Player #layout:left #audio:PlayerVoice
+Шухляда „НЕ ЧІПАТИ“. Звісно, зачинена. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice

@@ -34,7 +34,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -48,7 +48,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 48
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -126,10 +126,10 @@ TextureImporter:
       name: Background walls other1_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 220
-        width: 139
-        height: 144
+        x: 18
+        y: 660
+        width: 417
+        height: 432
       alignment: 9
       pivot: {x: 0.4964029, y: 0.7708333}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -148,10 +148,10 @@ TextureImporter:
       name: Background walls other1_1
       rect:
         serializedVersion: 2
-        x: 165
-        y: 246
-        width: 148
-        height: 92
+        x: 495
+        y: 738
+        width: 444
+        height: 276
       alignment: 9
       pivot: {x: 0.5067568, y: 0.7173913}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -170,10 +170,10 @@ TextureImporter:
       name: Background walls other1_2
       rect:
         serializedVersion: 2
-        x: 332
-        y: 220
-        width: 242
-        height: 127
+        x: 996
+        y: 660
+        width: 726
+        height: 381
       alignment: 9
       pivot: {x: 0.47107437, y: 0.6692913}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -192,10 +192,10 @@ TextureImporter:
       name: Background walls other1_3
       rect:
         serializedVersion: 2
-        x: 156
-        y: 4
-        width: 103
-        height: 233
+        x: 468
+        y: 12
+        width: 309
+        height: 699
       alignment: 9
       pivot: {x: 0.5048544, y: 0.7081545}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -214,10 +214,10 @@ TextureImporter:
       name: Background walls other1_4
       rect:
         serializedVersion: 2
-        x: 270
-        y: 150
-        width: 52
-        height: 87
+        x: 810
+        y: 450
+        width: 156
+        height: 261
       alignment: 9
       pivot: {x: 0.5, y: 0.6666667}
       border: {x: 0, y: 0, z: 0, w: 0}

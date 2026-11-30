@@ -43,16 +43,16 @@ public class HexGridManager : SceneTransition
     }
     private void StartHint()
     {
-        StartCoroutine(HintCoroutine());
-    }
-    private IEnumerator HintCoroutine()
-    {
-        yield return new WaitForSeconds(0.2f);
+        if (!hintButton.interactable)
+            return;
+
+        hintButton.interactable = false;
         getPath();
 
         if(path != null && path.Count > 1)
         {
             path[1].SetBlocked(true);
+            getPath();
         }
 
         CheckWin();
@@ -108,6 +108,7 @@ public class HexGridManager : SceneTransition
         GenerateHexGrid();
         LinkManagerToGrid();
         InitializeVirus();
+        hintButton.interactable = true;
     }
 
     private void LinkManagerToGrid()

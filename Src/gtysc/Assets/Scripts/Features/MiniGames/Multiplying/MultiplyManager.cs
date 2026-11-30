@@ -121,6 +121,10 @@ public class MultiplyManager : SceneTransition
     }
     private void startHint()
     {
+        if (!hintButton.interactable)
+            return;
+
+        hintButton.interactable = false;
         StartCoroutine(ShowHint());
     }
 

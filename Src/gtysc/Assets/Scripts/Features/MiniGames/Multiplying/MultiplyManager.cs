@@ -1,13 +1,17 @@
 using System.Collections;
 using System.Collections.Generic;
+using Core.Abstractions;
 using TMPro;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using VContainer;
 
 public class MultiplyManager : SceneTransition
 {
+    [Inject] private readonly IStoryManager storyManager;
+
     [SerializeField] private int size;
     [SerializeField] private float radius = 4f;
 
@@ -150,6 +154,7 @@ public class MultiplyManager : SceneTransition
         if (currentSum == estimatedSum)
         {
             current.color = Color.green;
+            storyManager?.SetFlag("minigame_multiply_completed");
             StartCoroutine(LoadLevel());
         }
     }

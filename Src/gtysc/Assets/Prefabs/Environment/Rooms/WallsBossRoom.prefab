@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8033153767846054187}
   - component: {fileID: 3296057701480546260}
   - component: {fileID: -6161801663994249107}
+  - component: {fileID: 9500000001}
   m_Layer: 0
   m_Name: WallsBossRoom
   m_TagString: Environment
@@ -120,17 +121,61 @@ EdgeCollider2D:
   m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
   m_Points:
-  - {x: -3.884282, y: 0.08483124}
-  - {x: -3.5635147, y: 0.084516525}
-  - {x: 3.9547954, y: 0.07714176}
+  - {x: 3.9547954, y: 0.0833333}
   - {x: 3.9538398, y: -2.1105032}
   - {x: 4.0156155, y: -2.1104143}
   - {x: 4.017414, y: -3.6431277}
   - {x: 3.9551845, y: -3.6431048}
   - {x: 3.9535508, y: -6.5845323}
   - {x: -3.9027023, y: -6.591002}
-  - {x: -3.9013472, y: 0.07833958}
+  - {x: -3.9013472, y: 0.0833333}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
   m_UseAdjacentEndPoint: 0
+--- !u!61 &9500000001
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 832612628352521849}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.03125, y: 1.0416667}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 8.5625, y: 1.9166667}
+  m_EdgeRadius: 0

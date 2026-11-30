@@ -153,7 +153,7 @@ PrefabInstance:
       objectReference: {fileID: 4849892082975972979}
     - target: {fileID: 2806931460440537080, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_text
-      value: Continue
+      value: Продовжити
       objectReference: {fileID: 0}
     - target: {fileID: 3601116577557585165, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_PixelsPerUnitMultiplier
@@ -1193,7 +1193,7 @@ PrefabInstance:
       objectReference: {fileID: 4575401449806383879}
     - target: {fileID: 2806931460440537080, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_text
-      value: Quit Game
+      value: Вийти
       objectReference: {fileID: 0}
     - target: {fileID: 4851013367326153948, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_Name
@@ -1399,7 +1399,7 @@ PrefabInstance:
       objectReference: {fileID: 2335037997060008280}
     - target: {fileID: 2806931460440537080, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_text
-      value: About
+      value: Про гру
       objectReference: {fileID: 0}
     - target: {fileID: 4851013367326153948, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_Name
@@ -1547,7 +1547,7 @@ PrefabInstance:
       objectReference: {fileID: 4575401449806383879}
     - target: {fileID: 2806931460440537080, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_text
-      value: Options
+      value: Опції
       objectReference: {fileID: 0}
     - target: {fileID: 4851013367326153948, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_Name

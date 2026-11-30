@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Settings
+  m_text: Налаштування
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5d72cce1c6596ea4fb593f92730e94c9, type: 2}
   m_sharedMaterial: {fileID: -927410181979764599, guid: 5d72cce1c6596ea4fb593f92730e94c9, type: 2}
@@ -95,9 +95,9 @@ MonoBehaviour:
   m_fontSize: 25
   m_fontSizeBase: 25
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_fontSizeMax: 25
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -341,7 +341,7 @@ MonoBehaviour:
   m_MultiSelect: 0
   m_Options:
     m_Options:
-    - m_Text: English
+    - m_Text: Англійська
       m_Image: {fileID: 0}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_OnValueChanged:
@@ -413,7 +413,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Option A
+  m_text: Англійська
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5d72cce1c6596ea4fb593f92730e94c9, type: 2}
   m_sharedMaterial: {fileID: -927410181979764599, guid: 5d72cce1c6596ea4fb593f92730e94c9, type: 2}
@@ -549,7 +549,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Language
+  m_text: Мова
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5d72cce1c6596ea4fb593f92730e94c9, type: 2}
   m_sharedMaterial: {fileID: -927410181979764599, guid: 5d72cce1c6596ea4fb593f92730e94c9, type: 2}
@@ -760,7 +760,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: English
+  m_text: Англійська
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5d72cce1c6596ea4fb593f92730e94c9, type: 2}
   m_sharedMaterial: {fileID: -927410181979764599, guid: 5d72cce1c6596ea4fb593f92730e94c9, type: 2}
@@ -1758,7 +1758,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2806931460440537080, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_text
-      value: Back
+      value: Назад
       objectReference: {fileID: 0}
     - target: {fileID: 4851013367326153948, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_Name
@@ -1975,7 +1975,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3936862203253749848, guid: 35c05927f38812e458d4eff7e42af90c, type: 3}
       propertyPath: m_text
-      value: Music Volume
+      value: Музика
       objectReference: {fileID: 0}
     - target: {fileID: 4772953294227592740, guid: 35c05927f38812e458d4eff7e42af90c, type: 3}
       propertyPath: m_Name
@@ -2131,7 +2131,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3936862203253749848, guid: 35c05927f38812e458d4eff7e42af90c, type: 3}
       propertyPath: m_text
-      value: Effects Volume
+      value: Звукові ефекти
       objectReference: {fileID: 0}
     - target: {fileID: 3936862203253749848, guid: 35c05927f38812e458d4eff7e42af90c, type: 3}
       propertyPath: m_margin.x
@@ -2303,7 +2303,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3936862203253749848, guid: 35c05927f38812e458d4eff7e42af90c, type: 3}
       propertyPath: m_text
-      value: Dialogue Speed
+      value: Темп діалогу
       objectReference: {fileID: 0}
     - target: {fileID: 3936862203253749848, guid: 35c05927f38812e458d4eff7e42af90c, type: 3}
       propertyPath: m_margin.z
@@ -2387,7 +2387,7 @@ PrefabInstance:
       objectReference: {fileID: 633648938185175192}
     - target: {fileID: 2806931460440537080, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_text
-      value: Reset
+      value: Скинути
       objectReference: {fileID: 0}
     - target: {fileID: 4851013367326153948, guid: 02e2fb1e933ad42428f46fcc045161ee, type: 3}
       propertyPath: m_Name

@@ -4,11 +4,7 @@
 Формальність. Кілька запитань для анкети. #speaker:Бабця Параска #portrait:Boss #layout:right #audio:BossLadyVoice
 Перше: ти працюєш сама чи в команді? #speaker:Бабця Параска #portrait:Boss #layout:right #audio:BossLadyVoice
 «Нарешті легке.» #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice
-    * Сама
-        Сама. Вночі. Тихо. Мене зазвичай ніхто не бачить.
-    * У команді
-        У команді. З мишами. Тобто з колегами. Дуже дрібними колегами.
-- (cont)
+Сама. Вночі. Тихо. Мене зазвичай ніхто не бачить. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice
 Цікаво. А що ти робиш із тим, що люди самі віддають? #speaker:Бабця Параска #portrait:Boss #layout:right #audio:BossLadyVoice
 Оформлюю. Документально. Під подушкою. Тобто в папці. #speaker:Зіна #portrait:Player #layout:left #audio:PlayerVoice
 Крильця під курткою не мнуться? #speaker:Бабця Параска #portrait:Boss #layout:right #audio:BossLadyVoice

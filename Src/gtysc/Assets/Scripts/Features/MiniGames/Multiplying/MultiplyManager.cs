@@ -157,7 +157,7 @@ public class MultiplyManager : SceneTransition
     {
         if (currentSum == estimatedSum)
         {
-            current.color = Color.green;
+            current.color = new Color(0.05f, 0.38f, 0.19f);
             storyManager?.SetFlag("minigame_multiply_completed");
             StartCoroutine(LoadLevel());
         }

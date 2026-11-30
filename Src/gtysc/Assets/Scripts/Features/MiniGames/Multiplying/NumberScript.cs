@@ -1,17 +1,19 @@
+using TMPro;
 using UnityEngine;
 
 public class NumberScript : MonoBehaviour
 {
-    [SerializeField] private Transform[] numPrefabs;
+    [SerializeField] private TMP_FontAsset numberFont;
 
-    private Transform num;
     private int value;
     private bool isChosen;
 
     private Collider2D objectCollider;
 
-    private SpriteRenderer numberSprite;
+    private TextMeshPro numberText;
     private SpriteRenderer circleSprite;
+    private static readonly Color numberColor = new Color(0.12f, 0.06f, 0.2f);
+    private static readonly Color chosenColor = new Color(0.74f, 0.02f, 0.29f);
 
     private NumberScript connected;
 
@@ -21,12 +23,20 @@ public class NumberScript : MonoBehaviour
 
         this.value = value;
 
-        num = Instantiate(numPrefabs[value - 1], transform);
 
         objectCollider = transform.GetChild(1).GetComponent<Collider2D>();
 
-        numberSprite = num.GetComponent<SpriteRenderer>();
-        numberSprite.gameObject.SetActive(true);
+        numberText = new GameObject("Number").AddComponent<TextMeshPro>();
+        numberText.transform.SetParent(transform, false);
+        numberText.transform.localPosition = new Vector3(0f, 0.23f, 0f);
+        numberText.rectTransform.sizeDelta = new Vector2(1.4f, 1.3f);
+        numberText.font = numberFont;
+        numberText.fontSize = 9f;
+        numberText.fontStyle = FontStyles.Bold;
+        numberText.alignment = TextAlignmentOptions.Center;
+        numberText.text = value.ToString();
+        numberText.color = numberColor;
+        numberText.GetComponent<MeshRenderer>().sortingOrder = 3;
 
         circleSprite = transform.GetChild(2).GetComponent<SpriteRenderer>();
         circleSprite.color = Color.white;
@@ -79,14 +89,7 @@ public class NumberScript : MonoBehaviour
 
     public void UpdateChosen()
     {
-        if(isChosen)
-        {
-            numberSprite.color = Color.red;
-        }
-        else
-        {
-            numberSprite.color = Color.white;
-        }
+        numberText.color = isChosen ? chosenColor : numberColor;
     }
 
     public bool IsConnected()

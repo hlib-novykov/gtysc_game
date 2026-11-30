@@ -208,16 +208,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f68d12d8904f3b241bae98fccd9ecee9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  numPrefabs:
-  - {fileID: 7812523300271825341, guid: 939f9a56d6834f14fa5bccf0c5ea9fd5, type: 3}
-  - {fileID: 7812523300271825341, guid: 7cbda2e553461ef40b5c675f67acb191, type: 3}
-  - {fileID: 7812523300271825341, guid: e4fdfe084b41525498a77bb7df15a2dd, type: 3}
-  - {fileID: 7812523300271825341, guid: 802e3a63268c00f49ab0cf2ad2ee4313, type: 3}
-  - {fileID: 7812523300271825341, guid: cffa1aa992dbbb646b9c861c6b729763, type: 3}
-  - {fileID: 7812523300271825341, guid: ef31975f6a0fb9842ac8f19e3ba27b0e, type: 3}
-  - {fileID: 7812523300271825341, guid: 0716b10eeecad6a45abd6c04878f8839, type: 3}
-  - {fileID: 7812523300271825341, guid: 7c09acf012b577546bd4aad2973e3d2d, type: 3}
-  - {fileID: 7812523300271825341, guid: 78f4680dbc2d62e46919ba7ca2776c7c, type: 3}
+  numberFont: {fileID: 11400000, guid: f49f210d4ffa6db4e9fbd755b8323a51, type: 2}
 --- !u!1 &5963240333692955688
 GameObject:
   m_ObjectHideFlags: 0

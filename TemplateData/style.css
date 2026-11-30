@@ -1,16 +1,108 @@
-body { padding: 0; margin: 0 }
-#unity-container { position: absolute }
-#unity-container.unity-desktop { left: 50%; top: 50%; transform: translate(-50%, -50%) }
-#unity-container.unity-mobile { position: fixed; width: 100%; height: 100% }
-#unity-canvas { background: #231F20 }
-.unity-mobile #unity-canvas { width: 100%; height: 100% }
-#unity-loading-bar { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: none }
-#unity-logo { width: 154px; height: 130px; background: url('unity-logo-dark.png') no-repeat center }
-#unity-progress-bar-empty { width: 141px; height: 18px; margin-top: 10px; margin-left: 6.5px; background: url('progress-bar-empty-dark.png') no-repeat center }
-#unity-progress-bar-full { width: 0%; height: 18px; margin-top: 10px; background: url('progress-bar-full-dark.png') no-repeat center }
-#unity-footer { position: relative }
-.unity-mobile #unity-footer { display: none }
-#unity-logo-title-footer { float:left; width: 102px; height: 38px; background: url('unity-logo-title-footer.png') no-repeat center }
-#unity-build-title { float: right; margin-right: 10px; line-height: 38px; font-family: arial; font-size: 18px }
-#unity-fullscreen-button { cursor:pointer; float: right; width: 38px; height: 38px; background: url('fullscreen-button.png') no-repeat center }
-#unity-warning { position: absolute; left: 50%; top: 5%; transform: translate(-50%); background: white; padding: 10px; display: none }
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  margin: 0;
+}
+
+#unity-container {
+  position: relative;
+  width: min(960px, 100vw, max(0px, (100dvh - 38px) * 16 / 9));
+}
+
+#unity-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #231f20 center / cover;
+}
+
+#unity-loading-bar {
+  position: absolute;
+  top: calc((100% - 38px) / 2);
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#unity-logo {
+  width: 154px;
+  height: 130px;
+  background: url("unity-logo-dark.png") no-repeat center;
+}
+
+#unity-progress-bar-empty {
+  width: 141px;
+  height: 18px;
+  margin: 10px auto 0;
+  background: url("progress-bar-empty-dark.png") no-repeat center;
+}
+
+#unity-progress-bar-full {
+  width: 0;
+  height: 100%;
+  background: url("progress-bar-full-dark.png") no-repeat left;
+}
+
+#unity-footer {
+  display: flex;
+  align-items: center;
+  height: 38px;
+  gap: 10px;
+}
+
+#unity-logo-title-footer {
+  width: 102px;
+  height: 38px;
+  background: url("unity-logo-title-footer.png") no-repeat center;
+}
+
+#unity-build-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font: 18px Arial, sans-serif;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#unity-fullscreen-button {
+  flex: 0 0 38px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  background: url("fullscreen-button.png") no-repeat center;
+  cursor: pointer;
+}
+
+#unity-fullscreen-button:disabled {
+  cursor: default;
+}
+
+#unity-warning {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  right: 5%;
+}
+
+#unity-warning > div {
+  padding: 10px;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+
+#unity-warning > .error {
+  background: #f77;
+}
+
+#unity-warning > .warning {
+  background: #ff8;
+}
+
+@media (max-width: 480px) {
+  #unity-logo-title-footer {
+    display: none;
+  }
+}

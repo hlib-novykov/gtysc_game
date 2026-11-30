@@ -1,5 +1,4 @@
 using Core.Abstractions;
-using TMPro;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -8,6 +7,7 @@ using VContainer;
 public class AppScript : SceneTransition
 {
     [SerializeField] private string completionFlag;
+    [SerializeField] private Sprite completionMarker;
     [Inject] private readonly IStoryManager storyManager;
 
     private float lastClickTime;
@@ -24,18 +24,13 @@ public class AppScript : SceneTransition
             Debug.LogError("Collider was not found on the object!");
         }
 
-        if (!string.IsNullOrEmpty(completionFlag) && storyManager?.CheckFlag(completionFlag) == true)
+        if (completionMarker != null && !string.IsNullOrEmpty(completionFlag) && storyManager?.CheckFlag(completionFlag) == true)
         {
-            var marker = new GameObject("Completed").AddComponent<TextMeshPro>();
+            var marker = new GameObject("Completed").AddComponent<SpriteRenderer>();
             marker.transform.SetParent(transform, false);
             marker.transform.localPosition = new Vector3(0.43f, 0.43f, 0f);
-            marker.rectTransform.sizeDelta = new Vector2(0.75f, 0.45f);
-            marker.text = "OK";
-            marker.fontSize = 3f;
-            marker.fontStyle = FontStyles.Bold;
-            marker.color = new Color(0.65f, 1f, 0.4f);
-            marker.alignment = TextAlignmentOptions.Center;
-            marker.GetComponent<MeshRenderer>().sortingOrder = GetComponent<SpriteRenderer>().sortingOrder + 1;
+            marker.sprite = completionMarker;
+            marker.sortingOrder = GetComponent<SpriteRenderer>().sortingOrder + 1;
         }
     }
 

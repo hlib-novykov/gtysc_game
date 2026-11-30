@@ -103,6 +103,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   sceneToLoad: {fileID: 0}
+  completionMarker: {fileID: 21300000, guid: 6d81af28b2fe459fb44f00c9fccd0c77, type: 3}
 --- !u!61 &5191847410302247561
 BoxCollider2D:
   m_ObjectHideFlags: 0

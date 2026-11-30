@@ -4644,6 +4644,48 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6493296346945840026, guid: f9421d5431ad28b4394298450a3107a9, type: 3}
   m_PrefabInstance: {fileID: 9300000055}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &9600000001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4135692997145009969, guid: a32baf37192c00b4886edcec6a1443df, type: 3}
+      propertyPath: m_Name
+      value: AdministrationDoor
+      objectReference: {fileID: 0}
+    - target: {fileID: 6635698037638571199, guid: a32baf37192c00b4886edcec6a1443df, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.49
+      objectReference: {fileID: 0}
+    - target: {fileID: 6635698037638571199, guid: a32baf37192c00b4886edcec6a1443df, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 6635698037638571199, guid: a32baf37192c00b4886edcec6a1443df, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6635698037638571199, guid: a32baf37192c00b4886edcec6a1443df, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6635698037638571199, guid: a32baf37192c00b4886edcec6a1443df, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.92
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a32baf37192c00b4886edcec6a1443df, type: 3}
+--- !u!4 &9600000002 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6635698037638571199, guid: a32baf37192c00b4886edcec6a1443df, type: 3}
+  m_PrefabInstance: {fileID: 9600000001}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4661,3 +4703,4 @@ SceneRoots:
   - {fileID: 9300000032}
   - {fileID: 9300000042}
   - {fileID: 9300000052}
+  - {fileID: 9600000002}

@@ -1,5 +1,3 @@
-# Materials
+# Project materials
 
-This folder is intended for storing materials. You can create folders "Sprites", "Particles" etc.
-
-***Delete this file after real items are added to the folder.***
+This folder is reserved for project materials. The current rendering setup uses the Universal Render Pipeline 2D configuration. Inspect a scene renderer or prefab to find the material it actually uses.

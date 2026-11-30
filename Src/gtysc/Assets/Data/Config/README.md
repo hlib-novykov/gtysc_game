@@ -1,5 +1,3 @@
-# Data / Config
+# Configuration assets
 
-This folder is intended for storing configuration files.
-
-***Delete this file after real items are added to the folder.***
+This folder is reserved for data configuration. The active [GameSettings.asset](../../Scripts/Systems/Game/GameSettings.asset) and runtime state assets live under `Assets/Scripts/Systems/Game`. Unity platform and build settings are maintained under `ProjectSettings`.

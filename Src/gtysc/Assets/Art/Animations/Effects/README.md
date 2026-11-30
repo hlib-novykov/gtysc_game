@@ -1,5 +1,3 @@
-# Animations / Effects
+# Effect animations
 
-This folder is intended for storing animation effects.  
-
-***Delete this file after real items are added to the folder.***
+This folder is reserved for effect animation assets. The current game keeps dialogue portrait and layout animation under `Assets/Art/Animations/UI`.

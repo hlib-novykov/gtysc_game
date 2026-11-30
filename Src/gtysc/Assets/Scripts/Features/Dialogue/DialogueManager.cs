@@ -114,7 +114,21 @@ namespace ResponsibilityGame.GameSystems.Dialogue
 
             if (inputManager?.GetSubmitPressed() == true)
             {
+                if (currentReplicaLetters != null && currentReplicaLetters.Count > 0)
+                {
+                    foreach (var letter in currentReplicaLetters)
+                    {
+                        dialogueStringBuilder.Append(letter);
+                    }
+
+                    currentReplicaLetters.Clear();
+                    dialogueText.text = dialogueStringBuilder.ToString();
+                    timeElapsed = 0f;
+                    return;
+                }
+
                 ContinueStory();
+                return;
             }
 
             timeElapsed += Time.deltaTime;

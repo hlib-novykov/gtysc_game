@@ -1,12 +1,16 @@
 using System.Collections;
 using System.Collections.Generic;
+using Core.Abstractions;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using VContainer;
 
 public class HexGridManager : SceneTransition
 {
+    [Inject] private readonly IStoryManager storyManager;
+
     [SerializeField] public HexagonCell hexagonPrefab;
     [SerializeField] public int gridSizeX = 10;
     [SerializeField] public int gridSizeY = 10;
@@ -73,6 +77,7 @@ public class HexGridManager : SceneTransition
     {
         if (path == null)
         {
+            storyManager?.SetFlag("minigame_catch_completed");
             StartCoroutine(LoadLevel());
             return;
         }

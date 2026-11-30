@@ -1,11 +1,15 @@
 using System.Collections;
 using System.Collections.Generic;
+using Core.Abstractions;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using VContainer;
 
 public class Generator : SceneTransition
 {
+    [Inject] private readonly IStoryManager storyManager;
+
     public static Generator Instance;
 
     [SerializeField] private PipesCell _cellPrefab;
@@ -124,6 +128,7 @@ public class Generator : SceneTransition
     {
         if (endPipe.getFilled())
         {
+            storyManager?.SetFlag("minigame_pipes_completed");
             StartCoroutine(LoadLevel());
         }
         else

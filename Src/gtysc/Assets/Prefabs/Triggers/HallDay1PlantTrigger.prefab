@@ -199,7 +199,7 @@ MonoBehaviour:
     - rid: 3067560717609074767
       type: {class: StartDialogueAction, ns: Features.Story.Actions, asm: Assembly-CSharp}
       data:
-        inkJson: {fileID: 4900000, guid: 988761bd7b6ae704890713a6b98e1f74, type: 3}
+        inkJson: {fileID: 4900000, guid: 5e26971c9b5d3e747864be450067dae7, type: 3}
 --- !u!58 &6293567627781438408
 CircleCollider2D:
   m_ObjectHideFlags: 0

@@ -1,58 +1,62 @@
 # Зубна фея на мілині
 
-A Ukrainian-language 2D pixel-art adventure. Zinaida, a tooth fairy posing as a social worker, visits the Zubenko household with a quota of one hundred teeth before dawn.
+Україномовна двовимірна пригода з піксельною графікою. Зінаїда, зубна фея під виглядом соціальної працівниці, відвідує родину Зубенків. До світанку вона має зібрати сто зубів.
 
-[Play the WebGL release](https://hlib-novykov.github.io/gtysc_game/)
+[Грати у браузері (WebGL)](https://hlib-novykov.github.io/gtysc_game/)
 
-## Play
+## Як грати
 
-Choose **Нова гра** to start or **Продовжити** to load an available save.
+Виберіть **Нова гра**, щоб почати, або **Продовжити**, щоб завантажити збереження.
 
-| Control | Action |
+| Клавіша або пристрій | Дія |
 | --- | --- |
-| WASD or arrow keys | Move |
-| E | Interact when the prompt appears |
-| Space or Enter | Advance dialogue |
-| Esc | Pause during room exploration |
-| Mouse | Double-click Desktop apps and use minigame controls |
+| WASD або клавіші зі стрілками | Пересуватися |
+| E | Взаємодіяти, коли з’являється підказка |
+| Пробіл або Enter | Перейти до наступної репліки |
+| Esc | Призупинити гру під час дослідження кімнат |
+| Миша | Відкривати програми на робочому столі подвійним клацанням і керувати мінііграми |
 
-The first day starts in the corridor. Follow the opening monologue into the kitchen, talk to Lida and Paraska, return to the kitchen for Lida and Sofiika, then find Gena beside the living-room TV. The TV has its own dialogue. The computer opens the Desktop hub, where three minigames are available.
+Перший день починається в коридорі. Після вступного монологу йдіть до кухні, поговоріть із Лідою, а потім із Параскою. Поверніться на кухню до Ліди й Софійки, а далі знайдіть Гену біля телевізора у вітальні. Взаємодія з телевізором запускає окремий діалог. Комп’ютер відкриває робочий стіл із трьома мінііграми.
 
-- **Catch the cat** (`Catch the virus` scene) — block hexes to cut off every escape route. The board resets if the target escapes.
-- **Pipes** — rotate sections to connect the endpoints and start the flow. A failed connection generates another board.
-- **Count the teeth** (`Multiply` scene) — pair numbers so the sum of their products matches the displayed target.
+- **Спіймати кота** (сцена `Catch the virus`). Блокуйте шестикутні клітинки, щоб перекрити всі шляхи втечі. Якщо кіт утікає, поле оновлюється.
+- **Труби**. Обертайте секції, щоб з’єднати кінці трубопроводу, і запустіть воду. Якщо з’єднання не спрацює, гра створить нове поле.
+- **Порахувати зуби** (сцена `Multiply`). Об’єднуйте числа в пари так, щоб сума добутків дорівнювала показаному числу.
 
-A win returns to the Desktop and records a story flag. The evening dialogue requires all three wins and triggers on return to the living room. The script then leads into the nighttime rooms, the pursuing grandmother and the final corridor dialogue.
+Після перемоги гра повертає вас на робочий стіл і зберігає сюжетний прапорець. Вечірній діалог починається після повернення до вітальні, якщо виграно всі три мініігри. Далі за сюжетом ідуть нічні кімнати, переслідування бабцею та фінальний діалог у коридорі.
 
-## Current release and verification
+## Поточний випуск і результати перевірки
 
-The Pages release was verified against the merge of [playtest PR #2](https://github.com/hlib-novykov/gtysc_game/pull/2), commit `13f5eb9`. The published build was played through the opening, the daytime conversations, all 14 authored Paraska lines, the TV interaction and all three minigame wins.
+На GitHub Pages опубліковано збірку з коміту злиття `13f5eb9`. У ній перевірено вступ, денні розмови, усі 14 реплік у діалозі з Параскою, взаємодію з телевізором і перемогу в кожній із трьох мініігор. [Запит на злиття № 2](https://github.com/hlib-novykov/gtysc_game/pull/2)
 
-Two issues were reproduced in that build. A hint that closes the cat's last escape route can require another action to register the win. The Desktop return icon is clipped at the left edge and did not respond in the walkthrough. That stopped verification before the evening dialogue, night chase and final corridor. Follow-up source fixes are pending runtime verification and are outside the published release.
+Під час перевірки відтворено дві помилки. Якщо підказка перекриває коту останній шлях втечі, для зарахування перемоги може знадобитися ще одна дія. Піктограму повернення з робочого столу обрізано зліва, і під час проходження вона не реагувала на натискання. На цьому перевірка зупинилася, тому вечірній діалог, нічне переслідування та фінальну сцену в коридорі ще не пройдено. Виправлення підготовлено у вихідному коді. Вони чекають на перевірку в грі та ще не увійшли до опублікованої збірки.
 
-The images under [docs/redesign-screenshots](docs/redesign-screenshots/) are historical art previews from the redesign.
+У каталозі [docs/redesign-screenshots](docs/redesign-screenshots/) збережено зображення з попереднього етапу оновлення графіки.
 
-## Project layout
+## Структура проєкту
 
-The Unity project is [Src/gtysc](Src/gtysc/). Its editor version is **6000.0.58f2**. The project uses URP 2D, Cinemachine, Unity Input System, TextMesh Pro, Ink and VContainer. Package versions are pinned in the [Unity package manifest](Src/gtysc/Packages/manifest.json) and lockfile.
+Проєкт розташовано в каталозі [Src/gtysc](Src/gtysc/). Потрібна версія редактора Unity **6000.0.58f2**. Проєкт використовує URP 2D, Cinemachine, Unity Input System, TextMesh Pro, Ink і VContainer. Версії залежностей зафіксовано в [маніфесті пакунків Unity](Src/gtysc/Packages/manifest.json) та файлі блокування залежностей.
 
-| Path under `Src/gtysc/Assets` | Contents |
+| Шлях відносно `Src/gtysc/Assets` | Вміст |
 | --- | --- |
-| `Scenes/Core` | Bootstrap and main menu |
-| `Scenes/Levels/Day1` | Day and night versions of the playable rooms |
-| `Scenes/Levels/Test`, `Scenes/Levels/Template` | Test and authoring scenes |
-| `Scenes/MiniGames` | Desktop and the three minigames |
-| `Scripts/Core`, `Scripts/Systems`, `Scripts/Features` | Dependency injection, shared game services and gameplay |
-| `Data/Dialogue` | Ink sources and the compiled JSON played by Unity |
-| `Art`, `Audio`, `Prefabs` | Visual and audio assets and reusable scene objects |
-| `WebGLTemplates/Responsive` | Browser wrapper and responsive 16:9 player layout |
+| `Scenes/Core` | Початкова сцена та головне меню |
+| `Scenes/Levels/Day1` | Денні й нічні версії ігрових кімнат |
+| `Scenes/Levels/Test`, `Scenes/Levels/Template` | Тестові й шаблонні сцени |
+| `Scenes/MiniGames` | Робочий стіл і три мініігри |
+| `Scripts/Core`, `Scripts/Systems`, `Scripts/Features` | Ін’єкція залежностей, спільні ігрові служби та механіки |
+| `Data/Dialogue` | Вихідні файли Ink і скомпільовані JSON, які читає Unity |
+| `Art`, `Audio`, `Prefabs` | Графіка, звук і префаби |
+| `WebGLTemplates/Responsive` | Сторінка для запуску гри у браузері з адаптивною областю 16:9 |
 
-Start Unity play sessions from `Assets/Scenes/Core/Bootstrap.unity` so the global services are initialized. The normal scene order and included scenes are recorded in [EditorBuildSettings.asset](Src/gtysc/ProjectSettings/EditorBuildSettings.asset).
+Запускайте гру в редакторі Unity зі сцени `Assets/Scenes/Core/Bootstrap.unity`, щоб ініціалізувалися глобальні служби. Порядок сцен і перелік сцен, що входять до збірки, задано в [EditorBuildSettings.asset](Src/gtysc/ProjectSettings/EditorBuildSettings.asset).
 
-The global VContainer scope provides shared services. Scene scopes inject the scene components, and level changes are coordinated through `GameEvents.Level`. WebGL saves use PlayerPrefs. The standalone save manager writes JSON under Unity's persistent data path. Both include story flags and fired trigger IDs. See the [story trigger guide](Src/gtysc/Assets/Scripts/Features/Story/README.md) for dialogue and progression wiring.
+Глобальний контейнер VContainer надає спільні служби. Контейнери окремих сцен передають залежності їхнім компонентам. Переходи між рівнями координуються через `GameEvents.Level`. У WebGL збереження записуються в PlayerPrefs, а у збірці для комп’ютера записуються у форматі JSON до каталогу постійних даних Unity. Обидва способи зберігають сюжетні прапорці й ідентифікатори тригерів, що вже спрацювали. [Посібник із сюжетних тригерів](Src/gtysc/Assets/Scripts/Features/Story/README.md)
 
-## CI and release
+## CI та публікація
 
-The [WebGL workflow](.github/workflows/unity-build-webgl.yml) runs for pushes and pull requests targeting `main` and uploads the `WebGL-Build` artifact. Its Unity test runner step is currently disabled. The [deployment workflow](.github/workflows/unity-deploy-webgl.yml) publishes the artifact from successful `main` push builds to `gh-pages`.
+Процес збирання WebGL запускається після оновлення гілки `main` або для запитів на злиття в неї. Він завантажує артефакт `WebGL-Build`. Крок запуску тестів Unity наразі вимкнено. [Процес збирання WebGL](.github/workflows/unity-build-webgl.yml)
 
-For dialogue changes, keep each `.ink` source and its matching compiled `.json` together. Preserve Unity `.meta` files when editing or moving assets so references resolve. The repository is licensed under the [MIT License](LICENSE).
+Після успішного збирання, запущеного оновленням `main`, окремий процес публікує артефакт у гілці `gh-pages`. [Процес публікації](.github/workflows/unity-deploy-webgl.yml)
+
+Під час змін у діалогах оновлюйте разом вихідний файл `.ink` і відповідний скомпільований файл `.json`. Зберігайте файли Unity `.meta` під час редагування чи переміщення ресурсів, щоб не втратити посилання на них.
+
+Репозиторій поширюється за [ліцензією MIT](LICENSE).

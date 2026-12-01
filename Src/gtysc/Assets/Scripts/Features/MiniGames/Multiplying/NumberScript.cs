@@ -12,6 +12,8 @@ public class NumberScript : MonoBehaviour
 
     private SpriteRenderer numberSprite;
     private SpriteRenderer circleSprite;
+    private static readonly Color numberColor = new Color(0.12f, 0.06f, 0.2f);
+    private static readonly Color chosenColor = new Color(0.74f, 0.02f, 0.29f);
 
     private NumberScript connected;
 
@@ -22,10 +24,13 @@ public class NumberScript : MonoBehaviour
         this.value = value;
 
         num = Instantiate(numPrefabs[value - 1], transform);
+        num.localPosition = new Vector3(0f, 0.23f, 0f);
+        num.localScale = new Vector3(0.65f, 0.65f, 1f);
 
         objectCollider = transform.GetChild(1).GetComponent<Collider2D>();
 
         numberSprite = num.GetComponent<SpriteRenderer>();
+        numberSprite.color = numberColor;
         numberSprite.gameObject.SetActive(true);
 
         circleSprite = transform.GetChild(2).GetComponent<SpriteRenderer>();
@@ -81,11 +86,11 @@ public class NumberScript : MonoBehaviour
     {
         if(isChosen)
         {
-            numberSprite.color = Color.red;
+            numberSprite.color = chosenColor;
         }
         else
         {
-            numberSprite.color = Color.white;
+            numberSprite.color = numberColor;
         }
     }
 

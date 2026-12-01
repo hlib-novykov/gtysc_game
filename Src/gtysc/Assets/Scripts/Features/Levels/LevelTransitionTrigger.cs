@@ -32,7 +32,7 @@ public class LevelTransition : SceneTransition
 
     private void FixedUpdate()
     {
-        if (playerInRange)
+        if (playerInRange && !gameState.isDialoguePlaying)
         {
             visualCue.SetActive(true);
             if (inputManager.GetInteractPressed())

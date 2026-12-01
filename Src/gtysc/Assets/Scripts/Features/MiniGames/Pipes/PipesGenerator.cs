@@ -8,7 +8,6 @@ public class PipesGenerator : MonoBehaviour
     private int size;
     private PipesCell[,] pipes;
     private List<Vector2> path;
-    private List<PipesCell> startPipes;
 
     public PipesCell[,] CreateLevel()
     {
@@ -29,29 +28,18 @@ public class PipesGenerator : MonoBehaviour
     {
         int dist = 0;
 
-        pipes[0, 0].Init(1);
-
         while (path == null || dist < 2 * (size - 1))
         {
-            startPipes = new List<PipesCell>();
-
-            PipesCell start = pipes[0, 0];
-            startPipes.Add(start);
-
-            path = FindPath(2 * size - 1, startPipes[0]);
+            path = FindPath(2 * size - 1, pipes[0, 0]);
 
             if (path != null)
             {
-                int finishX = (int)path[0].x;
-                int finishY = (int)path[0].y;
-
-                PipesCell finish = pipes[finishX, finishY];
-                finish.Init(2);
-
-                startPipes.Add(finish);
-                dist = Distance(getCoordinates(startPipes[0]), getCoordinates(startPipes[1]));
+                dist = Distance(path[0], path[path.Count - 1]);
             }
         }
+
+        InitEndpoint(1, path[path.Count - 1], path[path.Count - 2]);
+        InitEndpoint(2, path[0], path[1]);
 
         for (int i = 1; i < path.Count - 1; i++)
         {
@@ -60,13 +48,20 @@ public class PipesGenerator : MonoBehaviour
         }
     }
 
+    private void InitEndpoint(int pipeType, Vector2 cell, Vector2 neighbor)
+    {
+        // Grid coordinates are (row, column), and the unrotated connector points down.
+        Vector2 direction = neighbor - cell;
+        int rotation = Mathf.RoundToInt(Mathf.Atan2(direction.y, -direction.x) * Mathf.Rad2Deg / 90f);
+        rotation = (rotation + 4) % 4;
+        pipes[(int)cell.x, (int)cell.y].Init(pipeType + rotation * 10);
+    }
+
     private void SpawnLevelRandom()
     {
         foreach (PipesCell pipe in pipes)
         {
-            int type = pipe.getType();
-
-            if (type == 0 || (type == 2 && !startPipes.Contains(pipe)))
+            if (pipe.getType() == 0)
             {
                 int randomPipeType = UnityEngine.Random.Range(3, 5);
                 pipe.Init(randomPipeType);
@@ -113,8 +108,6 @@ public class PipesGenerator : MonoBehaviour
 
         if (remainingLength == 0)
         {
-            newCell.Init(2);
-            startPipes.Add(newCell);
             return new List<Vector2> { getCoordinates(newCell) };
         }
 

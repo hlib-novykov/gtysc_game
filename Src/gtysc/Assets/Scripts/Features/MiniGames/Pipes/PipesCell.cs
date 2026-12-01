@@ -19,6 +19,7 @@ public class PipesCell : MonoBehaviour
 
     private SpriteRenderer emptySprite;
     private SpriteRenderer filledSprite;
+    private SpriteRenderer tileSprite;
 
     private List<Transform> connectBoxes;
 
@@ -56,16 +57,10 @@ public class PipesCell : MonoBehaviour
         emptySprite = currentPipe.GetChild(0).GetComponent<SpriteRenderer>();
         filledSprite = currentPipe.GetChild(1).GetComponent<SpriteRenderer>();
 
-        emptySprite.gameObject.SetActive(!isFilled);
-        filledSprite.gameObject.SetActive(isFilled);
-
-        if (PipeType == 1)
-        {
-            isFilled = true;
-            isMarked = true;
-            emptySprite.color = Color.yellow;
-            filledSprite.color = Color.yellow;
-        }
+        tileSprite = GetComponent<SpriteRenderer>();
+        isFilled = PipeType == 1;
+        isMarked = PipeType == 1;
+        UpdateFilled();
 
         connectBoxes = new List<Transform>();
         for (int i = 2; i < currentPipe.childCount; i++)
@@ -76,7 +71,7 @@ public class PipesCell : MonoBehaviour
 
     public void UpdateInput()
     {
-        if (PipeType == 0) return;
+        if (PipeType < 3) return;
 
         rotation = (rotation + 1) % (maxRotation + 1);
         currentPipe.transform.eulerAngles = new Vector3(0, 0, rotation * rotationMultiplier);
@@ -89,11 +84,7 @@ public class PipesCell : MonoBehaviour
         emptySprite.gameObject.SetActive(!isFilled);
         filledSprite.gameObject.SetActive(isFilled);
 
-        if(isMarked)
-        {
-            emptySprite.color = Color.yellow;
-            filledSprite.color = Color.yellow;
-        }
+        tileSprite.color = isMarked ? Color.cyan : Color.white;
     }
 
     public List<PipesCell> ConnectedPipes()

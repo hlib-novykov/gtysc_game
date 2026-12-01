@@ -136,6 +136,10 @@ PrefabInstance:
       value: Pipes
       objectReference: {fileID: 0}
     - target: {fileID: -6857504170545207973, guid: 6787f437f9263da4ba3dc6a247d0bffd, type: 3}
+      propertyPath: completionFlag
+      value: minigame_pipes_completed
+      objectReference: {fileID: 0}
+    - target: {fileID: -6857504170545207973, guid: 6787f437f9263da4ba3dc6a247d0bffd, type: 3}
       propertyPath: transitionAnimator
       value: 
       objectReference: {fileID: 797235825}
@@ -444,6 +448,10 @@ PrefabInstance:
     - target: {fileID: -6857504170545207973, guid: 6787f437f9263da4ba3dc6a247d0bffd, type: 3}
       propertyPath: sceneToLoad
       value: Catch the virus
+      objectReference: {fileID: 0}
+    - target: {fileID: -6857504170545207973, guid: 6787f437f9263da4ba3dc6a247d0bffd, type: 3}
+      propertyPath: completionFlag
+      value: minigame_catch_completed
       objectReference: {fileID: 0}
     - target: {fileID: -6857504170545207973, guid: 6787f437f9263da4ba3dc6a247d0bffd, type: 3}
       propertyPath: transitionAnimator
@@ -1058,6 +1066,10 @@ PrefabInstance:
     - target: {fileID: -6857504170545207973, guid: 6787f437f9263da4ba3dc6a247d0bffd, type: 3}
       propertyPath: sceneToLoad
       value: Multiply
+      objectReference: {fileID: 0}
+    - target: {fileID: -6857504170545207973, guid: 6787f437f9263da4ba3dc6a247d0bffd, type: 3}
+      propertyPath: completionFlag
+      value: minigame_multiply_completed
       objectReference: {fileID: 0}
     - target: {fileID: -6857504170545207973, guid: 6787f437f9263da4ba3dc6a247d0bffd, type: 3}
       propertyPath: transitionAnimator

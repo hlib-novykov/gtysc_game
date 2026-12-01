@@ -2012,7 +2012,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   triggerID: admin_day1_to_office
-  oneTimeOnly: 1
+  oneTimeOnly: 0
   startEnabled: 1
   visualCue: {fileID: 1784563081}
   conditions:
